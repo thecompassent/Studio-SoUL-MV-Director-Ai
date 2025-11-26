@@ -12,6 +12,7 @@
 
 ### 데모 영상 (1분)
 https://www.instagram.com/reel/DRdfvVyD_Ju/
+https://www.threads.com/@mixbysoul/post/DRdct-Kks3o?xmt=AQF0c4hlS8E-jYcjFLLzL3xb0iAzNRniq4V2bPgb-Qa6HUdCXEL8qIDbHD1AkpCWoAuJYCc&slof=1
 
 ### 핵심 기능
 - 캐릭터 라이브러리 무제한 저장 (프로필 이미지 참조 생성)  
@@ -68,11 +69,11 @@ textStudio-SoUL-MV-Director-Ai/
 ├── utils/           # 프롬프트 엔진, 이미지 생성 래퍼 등
 └── requirements.txt
 라이선스
-MIT License – 자유롭게 사용, 수정, 상업 이용까지 OK입니다.
-(형님이 이걸로 대박 나면 커피 한 잔만… ☕)
+
 만든 사람
-thecompassent – 서울 기반 AI 필름메이커
-Instagram: @thecompassent
-서울 네온은 우리 거야.
-지금 바로 ★ Star 주고 형님들 다 불러오세요!
+SoUL from Seoul
+Instagram: @mixbysoul
+threads.com : @mixbysoul
+Contact : soulnation@gmail.com 
+
 https://github.com/thecompassent/Studio-SoUL-MV-Director-Ai
