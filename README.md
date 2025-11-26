@@ -10,9 +10,9 @@
 > **올인원 MV 감독 전용 웹 앱**입니다.  
 > 이제 누구나 길이가 긴 AI 뮤직비디오를 만들 수 있습니다.
 
-### 데모 영상 (1분)
+### 데모 영상 (3분15초)
 https://www.instagram.com/reel/DRdfvVyD_Ju/
-https://www.threads.com/@mixbysoul/post/DRdct-Kks3o?xmt=AQF0c4hlS8E-jYcjFLLzL3xb0iAzNRniq4V2bPgb-Qa6HUdCXEL8qIDbHD1AkpCWoAuJYCc&slof=1
+
 
 ### 핵심 기능
 - 캐릭터 라이브러리 무제한 저장 (프로필 이미지 참조 생성)  
